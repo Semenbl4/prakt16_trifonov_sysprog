@@ -1,0 +1,5 @@
+﻿  prakt16_trifonov_sysprog.cpp
+C:\Users\st312-02\Desktop\trif\prakt16_trifonov_sysprog\prakt16_trifonov_sysprog\prakt16_trifonov_sysprog.cpp(155,26): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+C:\Users\st312-02\Desktop\trif\prakt16_trifonov_sysprog\prakt16_trifonov_sysprog\prakt16_trifonov_sysprog.cpp(108,1): warning C4715: PlayerFunc: значение возвращается не при всех путях выполнения
+C:\Users\st312-02\Desktop\trif\prakt16_trifonov_sysprog\prakt16_trifonov_sysprog\prakt16_trifonov_sysprog.cpp(212,1): warning C4715: BossFunc: значение возвращается не при всех путях выполнения
+  prakt16_trifonov_sysprog.vcxproj -> C:\Users\st312-02\Desktop\trif\prakt16_trifonov_sysprog\x64\Debug\prakt16_trifonov_sysprog.exe
